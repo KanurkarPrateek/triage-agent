@@ -1,6 +1,6 @@
 # Launch plan: Triage Agent on the Atlassian Marketplace
 
-Everything needed to list Triage Agent for Jira Service Management, by katyarailabs. Steps marked **You** need your accounts, your signature or your identity. The rest is done or scripted here.
+Everything needed to list Triage Agent for Jira Service Management, by KatyarAiLabs. Steps marked **You** need your accounts, your signature or your identity. The rest is done or scripted here.
 
 Sources: Atlassian's developer docs, read on 2026-12-05. They are linked inline below. Where Atlassian's own pages disagree, this plan takes the stricter reading.
 
@@ -65,7 +65,7 @@ Once the app is listed you can no longer share an install link from here. Test n
 
 ### D. Publish your Developer Space: this is where you sign
 Developer console → your Developer Space → **Settings** → **Make public on Marketplace** → **Review & publish** → accept → **Accept & publish**.
-- **Before you start:** the space needs a billing account and your billing consent, and its name becomes your public vendor name. Set it to `katyarailabs` first.
+- **Before you start:** the space needs a billing account and your billing consent, and its name becomes your public vendor name. Set it to `KatyarAiLabs` first.
 - **What you accept here:**
   - The [Atlassian Marketplace Partner Agreement](https://www.atlassian.com/licensing/marketplace/publisheragreement). It covers listing rules, revenue share if you ever charge, Atlassian's right to remove apps, and your security duties under the [Security Bug Fix Policy](https://developer.atlassian.com/platform/marketplace/security-bugfix-policy/): critical fixes within 10 days, high within 4 weeks.
   - The [Atlassian Developer Terms](https://developer.atlassian.com/platform/marketplace/atlassian-developer-terms/), which already apply from when you registered the app.

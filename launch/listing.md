@@ -6,7 +6,7 @@ Paste these into the listing form at marketplace.atlassian.com/manage/apps/creat
 
 - **App name** (max 60): Triage Agent for Jira Service Management
 - **Payment model:** Free
-- **Partner (vendor):** katyarailabs
+- **Partner (vendor):** KatyarAiLabs
 - **Hosting:** Cloud (Forge)
 - **Compatible with:** Jira Service Management Cloud
 - **Category:** IT & helpdesk. Second category, if allowed: Workflow & automation.
@@ -54,12 +54,12 @@ AI triage is optional and needs your own Anthropic or OpenAI API key. Everything
 
 ## Links
 
-- Documentation: `<SITE_URL>/index.html`
-- Privacy policy: `<SITE_URL>/privacy.html`
-- End user agreement: Atlassian Marketplace End User Agreement (choose the standard agreement in the form). Our extra AI terms are at `<SITE_URL>/terms.html`.
-- Data processing agreement: `<SITE_URL>/dpa.html`
-- Security: `<SITE_URL>/security.html`
-- Support: `<SITE_URL>/support.html` and the support email
+- Documentation: https://kanurkarprateek.github.io/triage-agent/index.html
+- Privacy policy: https://kanurkarprateek.github.io/triage-agent/privacy.html
+- End user agreement: Atlassian Marketplace End User Agreement (choose the standard agreement in the form). Our extra AI terms are at https://kanurkarprateek.github.io/triage-agent/terms.html.
+- Data processing agreement: https://kanurkarprateek.github.io/triage-agent/dpa.html
+- Security: https://kanurkarprateek.github.io/triage-agent/security.html
+- Support: https://kanurkarprateek.github.io/triage-agent/support.html and prateek.kanurkar@katyar.com
 
 ## Media
 

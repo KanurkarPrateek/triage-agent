@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
   <title>Triage Agent</title>
   <!--
-    Triage Agent by katyarailabs. Built from the katyar visual language (rounded diamonds,
+    Triage Agent by KatyarAiLabs. Built from the katyar visual language (rounded diamonds,
     copper chevron, maroon gradients, ivory tile) but a distinct mark:
     the queue (two small copper diamonds) feeds the request (maroon diamond),
     which a copper chevron routes forward.

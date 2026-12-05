@@ -46,11 +46,11 @@ Note for the form: if it distinguishes the app's sub-processors from services th
 | Privacy-enhancing technologies? | Data minimisation: no reporter identity is sent to AI, text is capped, and egress is off by default. |
 | GDPR role | **Processor** for End-User Data handled inside Forge. **Controller** only for partner-account contact data, such as support emails. |
 | CCPA role | Service provider. |
-| DPA link | `<SITE_URL>/dpa.html` |
+| DPA link | https://kanurkarprateek.github.io/triage-agent/dpa.html |
 | EEA transfers / mechanism | SCCs (in the DPA). |
-| Privacy policy link | `<SITE_URL>/privacy.html` |
-| Security contact | `<SECURITY_EMAIL>` (must also have an account on ecosystem.atlassian.net) |
-| Security policy link | `<SITE_URL>/security.html` |
+| Privacy policy link | https://kanurkarprateek.github.io/triage-agent/privacy.html |
+| Security contact | prateek.kanurkar@katyar.com (must also have an account on ecosystem.atlassian.net) |
+| Security policy link | https://kanurkarprateek.github.io/triage-agent/security.html |
 | Bug bounty | No. |
 | Encryption at rest | Yes, provided by Forge hosted storage. API keys are in Forge secret storage. |
 | Uses shared secrets or personal access tokens for Atlassian APIs? | **No.** It uses Forge `asUser()` and `asApp()` only. It stores customer AI-provider keys, which the security requirements allow (requirement 15 covers only Atlassian credentials). |

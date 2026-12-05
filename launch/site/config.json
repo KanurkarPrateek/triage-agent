@@ -1,10 +1,10 @@
 {
   "_note": "Fill every value, then run: node build.mjs. EFFECTIVE_DATE is the day the policies go live.",
-  "PARTNER_NAME": "katyarailabs",
-  "LEGAL_NAME": "",
-  "POSTAL_ADDRESS": "",
-  "CONTACT_EMAIL": "",
-  "SECURITY_EMAIL": "",
-  "EFFECTIVE_DATE": "",
-  "SITE_URL": ""
+  "PARTNER_NAME": "KatyarAiLabs",
+  "LEGAL_NAME": "Prateek Kanurkar",
+  "POSTAL_ADDRESS": "Regus Magarpatta City, Pentagon 2, Magarpatta City, Hadapsar, Pune, Maharashtra 411013, India",
+  "CONTACT_EMAIL": "prateek.kanurkar@katyar.com",
+  "SECURITY_EMAIL": "prateek.kanurkar@katyar.com",
+  "EFFECTIVE_DATE": "5 December 2026",
+  "SITE_URL": "https://kanurkarprateek.github.io/triage-agent/"
 }
