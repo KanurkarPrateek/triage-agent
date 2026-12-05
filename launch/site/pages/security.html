@@ -1,0 +1,34 @@
+<!-- title: Security -->
+<main>
+<div class="label">Trust</div>
+<h1 class="page">Security</h1>
+<p class="meta">Triage Agent for Jira Service Management</p>
+
+<h2>How the app is built</h2>
+<ul>
+  <li><b>Runs on Atlassian Forge.</b> The app has no servers of its own. Its code and storage run on Atlassian's infrastructure and inherit Forge's tenant isolation, encryption at rest and TLS.</li>
+  <li><b>Fewest permissions.</b> It asks only for the Jira and Jira Service Management scopes it uses: reading and updating requests, reading users, adding comments, and its own storage.</li>
+  <li><b>Outbound calls are limited.</b> The only outside addresses the app can reach are <code>api.anthropic.com</code> and <code>api.openai.com</code>, and only when an admin turns on AI triage.</li>
+  <li><b>API keys stay secret.</b> Customer AI keys are stored with Forge's encrypted secret storage. They are never sent to the browser, logged or included in errors. Only the last four characters are displayed.</li>
+  <li><b>Admin-only settings.</b> Only Jira admins can change settings or save and remove keys. The server checks this on every call, not just the screen.</li>
+  <li><b>Users act as themselves.</b> The Triage panel and the Rovo agent make Jira changes with the permissions of the person using them, so nobody can do more through the app than they could by hand. The automatic trigger uses the app's own permissions only to add notes and apply rules your admins wrote.</li>
+  <li><b>AI suggests, people decide.</b> AI output is checked against the data that was sent: invented request keys, unknown rules and unknown priorities are dropped. Customer text is escaped and marked as data, to resist instructions hidden in a request.</li>
+  <li><b>Rovo actions validate input.</b> Rovo action inputs are treated as untrusted: request keys are validated, text is length-limited, and each action's type (read, update, create) is declared accurately so Rovo asks for confirmation before changes.</li>
+  <li><b>No personal data in logs.</b> Logs hold request keys, counts and error messages, never request text, names or keys.</li>
+  <li><b>Dependencies are scanned.</b> Releases are checked for known vulnerabilities, along with Atlassian's own scanning.</li>
+</ul>
+
+<h2>Report a vulnerability</h2>
+<p>Email <a href="mailto:[[SECURITY_EMAIL]]">[[SECURITY_EMAIL]]</a> with the steps to reproduce it. Please give us a reasonable time to fix it before you disclose it publicly. We will acknowledge your report within 3 business days.</p>
+<p>We fix confirmed vulnerabilities within the times in Atlassian's Marketplace Security Bug Fix Policy:</p>
+<table>
+  <tr><th>Severity (CVSS)</th><th>Fixed within</th></tr>
+  <tr><td>Critical (9.0–10.0)</td><td>10 days</td></tr>
+  <tr><td>High (7.0–8.9)</td><td>4 weeks</td></tr>
+  <tr><td>Medium (4.0–6.9)</td><td>12 weeks</td></tr>
+  <tr><td>Low (below 4.0)</td><td>25 weeks</td></tr>
+</table>
+
+<h2>Incidents</h2>
+<p>If a security incident affects customer data, we notify Atlassian and affected customers without undue delay, as required by the Atlassian Marketplace Partner Agreement and our <a href="dpa.html">DPA</a>.</p>
+</main>

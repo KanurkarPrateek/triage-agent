@@ -1,0 +1,101 @@
+{
+  "_note": "Each scene is a branded card (kind: card) or real footage from the demo site (kind: footage, file in footage/). 'say' is the voiceover, 'caption' is burned in at the bottom. build.py makes each scene as long as its voiceover or its footage, whichever is longer. Voiceover uses VoiceStudio (voice 'The Teacher') when the app is running, else macOS say.",
+  "voicestudio": {
+    "voice": "3caf73ef"
+  },
+  "voice": "Samantha",
+  "rate": 178,
+  "scenes": [
+    {
+      "id": "01-title",
+      "kind": "card",
+      "card": "title",
+      "say": "Meet Triage Agent, for Jira Service Management."
+    },
+    {
+      "id": "02-problem",
+      "kind": "card",
+      "card": "problem",
+      "say": "Service desks lose hours to the same three things: duplicate requests, routing by hand, and typing the same replies again and again."
+    },
+    {
+      "id": "03-settings",
+      "kind": "footage",
+      "file": "03-settings.mp4",
+      "caption": "Admins write simple routing rules. No scripting.",
+      "say": "A Jira admin opens Triage Agent settings and adds a routing rule. Requests that mention VPN get high priority and the network label.",
+      "sub": "Requests mentioning VPN → High priority, label “network”"
+    },
+    {
+      "id": "04-create",
+      "kind": "footage",
+      "file": "04-create.mp4",
+      "caption": "A new request arrives",
+      "say": "Now a new request comes in, worded differently from ones the team has already seen.",
+      "sub": "Worded differently from the ones the team already has"
+    },
+    {
+      "id": "05-panel",
+      "kind": "footage",
+      "file": "05-panel.mp4",
+      "caption": "Routing suggested, duplicates found",
+      "say": "Open it, and the Triage panel already shows the matching rule, and the likely duplicates, each with a similarity score.",
+      "sub": "The Triage panel shows the matched rule and likely duplicates, with scores"
+    },
+    {
+      "id": "05a-note",
+      "kind": "footage",
+      "file": "05a-note.mp4",
+      "caption": "An internal note flags the originals for every agent",
+      "captionTop": true,
+      "say": "Triage Agent also leaves an internal note naming the likely originals, so every agent sees it.",
+      "sub": "Posted automatically within seconds of the request arriving"
+    },
+    {
+      "id": "06-merge",
+      "kind": "footage",
+      "file": "06-merge.mp4",
+      "caption": "One-click merge keeps the customer in the loop",
+      "say": "Apply the routing in one click. Then merge. The duplicate is linked, the customer is added to the original and told why, and the copy is closed.",
+      "sub": "Linked, customer moved to the original and told, copy closed"
+    },
+    {
+      "id": "07-reply",
+      "kind": "footage",
+      "file": "07-reply.mp4",
+      "caption": "Reply from templates your team controls",
+      "say": "On the original request, agents reply from templates your team controls, as a public reply or an internal note.",
+      "sub": "Send as a public reply or save as an internal note"
+    },
+    {
+      "id": "08-byok",
+      "kind": "footage",
+      "file": "08-byok.mp4",
+      "optional": true,
+      "caption": "Bring your own key: Anthropic or OpenAI",
+      "say": "Want more? Add your own Anthropic or OpenAI key. It's checked, stored encrypted, and only the last four characters are ever shown.",
+      "sub": "Checked, stored encrypted, only the last 4 characters shown"
+    },
+    {
+      "id": "08b-ai",
+      "kind": "footage",
+      "file": "08b-ai.mp4",
+      "optional": true,
+      "caption": "AI triage suggests. Your agents decide.",
+      "say": "Now every request gets a summary, a suggested priority, a reason for each duplicate, and a drafted reply. The AI only suggests. Your agents decide.",
+      "sub": "Summary, priority, a reason per duplicate and a draft reply"
+    },
+    {
+      "id": "09-byok",
+      "kind": "card",
+      "card": "byok",
+      "say": "No Rovo credits. You pay your AI provider directly, and it's off until you turn it on."
+    },
+    {
+      "id": "10-outro",
+      "kind": "card",
+      "card": "outro",
+      "say": "Triage Agent. Every request, sorted, before anyone opens it. Free on the Atlassian Marketplace."
+    }
+  ]
+}

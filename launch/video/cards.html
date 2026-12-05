@@ -1,0 +1,99 @@
+<!doctype html>
+<!-- Video cards, 1920x1080. Open as cards.html#title, #problem, #byok, #outro, or #caption=Some%20text (lower-third). -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: transparent; }
+  .card { position: absolute; inset: 0; background: #5E1A2A; display: none; }
+  .grid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(4, 1fr); }
+  .grid div { border-right: 1px solid rgba(246,190,142,.07); border-bottom: 1px solid rgba(246,190,142,.07); }
+  .grid div:nth-child(3n) { background: #561726; } .grid div:nth-child(5n) { background: #652031; } .grid div:nth-child(7n) { background: #6E2437; }
+  .grid .cu { background: linear-gradient(160deg, #D58A50, #C97A40 55%, #B5682F) !important; }
+  .arc { position: absolute; border-radius: 50%; border: 1.5px solid rgba(246,190,142,.15); }
+  .lab { font: 500 20px 'IBM Plex Mono', monospace; letter-spacing: .3em; text-transform: uppercase; color: rgba(246,190,142,.75); }
+  .wrap { position: absolute; left: 200px; right: 200px; top: 50%; transform: translateY(-50%); }
+  h1 { font: 700 132px/0.98 'Inter Tight', sans-serif; letter-spacing: -.045em; color: #FBF6F0; }
+  h2 { font: italic 400 112px/1.05 'Newsreader', Georgia, serif; letter-spacing: -.02em; color: #F6BE8E; }
+  .big { font: 700 92px/1.04 'Inter Tight', sans-serif; letter-spacing: -.04em; color: #FBF6F0; }
+  .big em { font: italic 400 92px 'Newsreader', serif; color: #F6BE8E; letter-spacing: -.02em; }
+  .logo { width: 180px; height: 180px; border-radius: 40px; box-shadow: 0 20px 60px rgba(28,10,14,.4); }
+  .row { display: flex; align-items: center; gap: 48px; }
+  ul.pains { list-style: none; margin-top: 56px; }
+  ul.pains li { font: 600 56px/1.5 'Inter Tight', sans-serif; color: #FBF6F0; letter-spacing: -.02em; }
+  ul.pains li span { font: 500 26px 'IBM Plex Mono', monospace; color: #F6BE8E; margin-right: 28px; letter-spacing: .1em; }
+  .by { margin-top: 64px; font: 500 24px 'IBM Plex Mono', monospace; letter-spacing: .3em; text-transform: uppercase; color: rgba(246,190,142,.8); }
+  /* Lower-third caption over footage */
+  #caption { position: absolute; left: 0; right: 0; bottom: 0; height: 1080px; display: none; }
+  #caption .bar { position: absolute; left: 64px; bottom: 56px; display: flex; align-items: center; gap: 22px; padding: 22px 34px 22px 22px; background: rgba(62,15,27,.92); border-radius: 18px; box-shadow: 0 12px 40px rgba(28,10,14,.35); }
+  #caption img { width: 56px; height: 56px; border-radius: 12px; }
+  #caption span { display: block; font: 600 38px 'Inter Tight', sans-serif; color: #FBF6F0; letter-spacing: -.015em; }
+  #caption small { display: block; margin-top: 6px; font: 500 24px 'Inter Tight', sans-serif; color: #F6BE8E; }
+</style>
+</head>
+<body>
+<div class="card" id="title">
+  <div class="grid"></div>
+  <div class="arc" style="width:1300px;height:1300px;left:-520px;top:120px"></div>
+  <div class="wrap">
+    <div class="row"><img class="logo" src="../../assets/logo.svg"><div class="lab">Triage Agent · for Jira Service Management</div></div>
+    <h1 style="margin-top:64px">Every request, sorted.</h1>
+    <h2>Before anyone opens it.</h2>
+  </div>
+</div>
+<div class="card" id="problem">
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="lab">The problem</div>
+    <ul class="pains">
+      <li><span>01</span>The same issue, reported again and again</li>
+      <li><span>02</span>Every request routed by hand</li>
+      <li><span>03</span>The same replies, typed again</li>
+    </ul>
+  </div>
+</div>
+<div class="card" id="byok">
+  <div class="grid"></div>
+  <div class="arc" style="width:1100px;height:1100px;left:1250px;top:-560px"></div>
+  <div class="wrap">
+    <div class="lab">Bring your own key</div>
+    <div class="big" style="margin-top:40px">No Rovo credits.<br><em>Your provider, your bill.</em></div>
+    <ul class="pains" style="margin-top:48px">
+      <li><span>→</span>Anthropic or OpenAI, your choice</li>
+      <li><span>→</span>Off until you turn it on</li>
+    </ul>
+  </div>
+</div>
+<div class="card" id="outro">
+  <div class="grid"></div>
+  <div class="arc" style="width:1300px;height:1300px;left:-520px;top:120px"></div>
+  <div class="wrap">
+    <img class="logo" src="../../assets/logo.svg">
+    <h1 style="margin-top:56px">Triage Agent</h1>
+    <h2>for Jira Service Management</h2>
+    <div class="by">Free on the Atlassian Marketplace · by katyarailabs</div>
+  </div>
+</div>
+<div id="caption"><div class="bar"><img src="../../assets/logo.svg"><div><span id="captext"></span><small id="capsub"></small></div></div></div>
+<script>
+  // Tiles: same pattern on every card, one copper tile.
+  document.querySelectorAll('.grid').forEach((g) => {
+    for (let i = 0; i < 32; i++) { const d = document.createElement('div'); if (i === 31) d.className = 'cu'; g.appendChild(d); }
+  });
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith('caption=')) {
+    document.getElementById('caption').style.display = 'block';
+    // caption=Text|top puts the caption at the top right instead of the bottom left.
+    // caption=Text|pos|subline  (pos: 'top' or empty)
+    const [text, pos, sub] = h.slice(8).split('|');
+    document.getElementById('captext').textContent = text;
+    if (sub) document.getElementById('capsub').textContent = sub; else document.getElementById('capsub').remove();
+    if (pos === 'top') Object.assign(document.querySelector('#caption .bar').style, { top: '120px', bottom: 'auto', left: 'auto', right: '64px' });
+  } else {
+    (document.getElementById(h) || document.getElementById('title')).style.display = 'block';
+  }
+</script>
+</body>
+</html>

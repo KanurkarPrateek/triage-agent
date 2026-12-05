@@ -1,0 +1,77 @@
+<!-- title: Documentation -->
+<section class="hero"><div class="in">
+  <div class="label" style="color:var(--copper-light)">Triage Agent for Jira Service Management</div>
+  <h1>Every request, sorted.</h1>
+  <p class="it">Before anyone opens it.</p>
+  <p>Triage Agent finds duplicate requests, routes new requests with your own rules, merges duplicates in one click and helps agents reply faster. AI triage is optional and runs on your own Anthropic or OpenAI key.</p>
+</div></section>
+
+<main class="wide">
+<div class="grid3">
+  <div><span class="label">01 · Duplicates</span><h3>Spot them on arrival</h3>Each new request is compared with recent requests in the same project. Likely duplicates get an internal note that links the original.</div>
+  <div><span class="label">02 · Routing</span><h3>Your rules, applied</h3>Keyword and request-type rules set priority, assignee, labels and components. You choose: suggest only, or apply automatically.</div>
+  <div><span class="label">03 · Replies</span><h3>Merge and reply</h3>Merge a duplicate into the original in one click, and reply from templates your team controls.</div>
+</div>
+
+<div class="note"><b>No AI key needed to start.</b> Duplicate detection, routing rules, merging, reply templates and the Rovo agent all work without one. AI triage is an optional extra that uses <b>your own</b> Anthropic or OpenAI API account; you pay that provider directly.</div>
+
+<h2 id="install">1. Install</h2>
+<ol>
+  <li>In Jira, open <b>Apps → Explore more apps</b>, search for <b>Triage Agent</b> and choose <b>Get app</b>. Only Jira admins can install apps.</li>
+  <li>Review the permissions and confirm. The app works in Jira Service Management service projects.</li>
+</ol>
+
+<h2 id="setup">2. Set it up (Jira admins)</h2>
+<p>Go to <b>Jira settings → Apps → Triage Agent settings</b>.</p>
+<h3>Settings</h3>
+<table>
+  <tr><th>Setting</th><th>What it does</th><th>Default</th></tr>
+  <tr><td>Triage new requests automatically</td><td>Runs triage when a request is created.</td><td>On</td></tr>
+  <tr><td>Apply routing automatically</td><td>Off: the routing is only suggested in the panel. On: it is applied to the request.</td><td>Off</td></tr>
+  <tr><td>Add an internal note when likely duplicates are found</td><td>Leaves an agents-only note that names the likely originals.</td><td>On</td></tr>
+  <tr><td>Look for duplicates in the last N days</td><td>How far back to search.</td><td>30</td></tr>
+  <tr><td>Duplicate threshold (0.1–0.95)</td><td>How similar two requests must be to count as a likely duplicate. Raise it if you see too many matches.</td><td>0.35</td></tr>
+  <tr><td>Only these project keys</td><td>Limit triage to some service projects. Blank means all.</td><td>All</td></tr>
+</table>
+<h3>Routing rules</h3>
+<p>Choose <b>Add rule</b>. A rule matches when the request contains any of its <b>keywords</b> or has one of its <b>request types</b>. It can set a <b>priority</b>, an <b>assignee</b> (account ID), <b>labels</b> and <b>components</b>. When several rules match, the highest priority wins, the assignee comes from the best-matching rule, and labels and components are combined. A match in the summary counts more than one in the description.</p>
+<h3>Reply templates</h3>
+<p>Three templates come ready to edit: Acknowledge, Duplicate of existing request, and Resolved. Templates can use placeholders such as <code>{{reporter}}</code>, <code>{{summary}}</code>, <code>{{key}}</code>, <code>{{target}}</code> and <code>{{agent}}</code>.</p>
+
+<h2 id="ai">3. Optional: AI triage on your own key</h2>
+<ol>
+  <li>In <b>AI triage (bring your own key)</b>, pick a provider: <b>Anthropic</b> or <b>OpenAI</b>.</li>
+  <li>Paste an API key from your own account and choose <b>Check and save</b>. The key is checked with the provider, then stored in encrypted Forge secret storage. Afterwards only its last four characters are shown.</li>
+  <li>Pick a model. For OpenAI, the list comes from the models your key can use.</li>
+  <li>Turn on <b>Use AI triage</b>. Choose whether AI runs on every new request or only when an agent clicks <b>Run AI</b>.</li>
+</ol>
+<p>For each request, AI triage writes a short summary, suggests a priority and a routing rule, checks the likely duplicates and gives a one-line reason for each, and drafts a first reply. <b>The AI only suggests.</b> It never changes a request by itself. An agent applies the suggestions from the panel.</p>
+<div class="note"><b>What is sent to your AI provider:</b> the request summary, description (up to 6,000 characters) and request type, the names and keywords of your routing rules, and up to 10 earlier requests (summary plus up to 600 characters each). Reporter names and email addresses are not sent. Nothing is sent while AI triage is off. See the <a href="privacy.html">privacy policy</a>.</div>
+<p>To stop using AI, turn off <b>Use AI triage</b>, or choose <b>Remove</b> to delete the saved key.</p>
+
+<h2 id="use">4. Day to day (agents)</h2>
+<h3>The Triage panel</h3>
+<p>Open any request in a service project. The <b>Triage</b> panel shows:</p>
+<ul>
+  <li><b>Routing</b>: the matched rule, or the AI suggestion, with a button to apply it.</li>
+  <li><b>Possible duplicates</b>: each with a similarity score, or an AI reason, and a <b>Merge into …</b> button.</li>
+  <li><b>Reply from a template</b>: pick a template, edit it, then send it as a public reply or save it as an internal note.</li>
+  <li><b>AI triage</b> (when on): the summary, priority and draft reply, and a <b>Run AI</b> button.</li>
+</ul>
+<h3>Merging a duplicate</h3>
+<p>Merging links the duplicate to the original, adds the duplicate's reporter and participants to the original so they keep getting updates, and adds a note. You can also close the duplicate and tell the customer with a public reply. Each of these is a checkbox you can turn off before confirming.</p>
+<h3>The Rovo agent</h3>
+<p>If your site has Rovo, open Rovo chat on a request and choose <b>Triage Agent</b>. Ask "Triage this request", "Is this a duplicate?" or "Draft a reply to the customer". The agent works with your own Jira permissions and asks before it changes anything. It saves drafts as internal notes only.</p>
+
+<h2 id="faq">5. Questions</h2>
+<h3>Does it use Rovo credits?</h3>
+<p>Automatic triage and the panel do not use Rovo. AI triage uses your own Anthropic or OpenAI key, not Rovo credits. Chatting with the Rovo agent uses Rovo, like any Rovo agent.</p>
+<h3>Why does it say "possible" duplicates?</h3>
+<p>Without AI, similarity is based on shared words, so a reworded duplicate with no words in common can be missed. AI triage catches those. You always confirm before merging.</p>
+<h3>Does the app work in software or business projects?</h3>
+<p>No. It only triages Jira Service Management service projects.</p>
+<h3>What happens when I uninstall?</h3>
+<p>The app stops running at once. Its settings, rules, templates, triage results and saved API keys are deleted by Atlassian's Forge platform on its standard schedule. Notes and comments the app already added to requests stay, like any other comment.</p>
+<h3>Need help?</h3>
+<p>See <a href="support.html">Support</a>.</p>
+</main>

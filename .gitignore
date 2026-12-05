@@ -1,0 +1,5 @@
+node_modules/
+.forge/
+launch/site/dist/
+launch/video/build/
+.DS_Store

@@ -1,0 +1,10 @@
+{
+  "_note": "Fill every value, then run: node build.mjs. EFFECTIVE_DATE is the day the policies go live.",
+  "PARTNER_NAME": "katyarailabs",
+  "LEGAL_NAME": "",
+  "POSTAL_ADDRESS": "",
+  "CONTACT_EMAIL": "",
+  "SECURITY_EMAIL": "",
+  "EFFECTIVE_DATE": "",
+  "SITE_URL": ""
+}

@@ -1,0 +1,64 @@
+<!-- title: Privacy policy -->
+<main>
+<div class="label">Legal</div>
+<h1 class="page">Privacy policy</h1>
+<p class="meta">Triage Agent for Jira Service Management · Effective [[EFFECTIVE_DATE]]</p>
+
+<p>This policy explains what data the Triage Agent app ("the app") handles, where that data goes, and your choices. The app is published on the Atlassian Marketplace by [[LEGAL_NAME]], trading as [[PARTNER_NAME]] ("we", "us").</p>
+
+<div class="note"><b>In short:</b> the app runs on Atlassian's Forge platform and has no servers of its own. We do not receive, store or see your Jira data. If an admin turns on optional AI triage, request text is sent straight from Atlassian's platform to the AI provider the admin chose (Anthropic or OpenAI), using the admin's own API key.</div>
+
+<h2>1. Where the app runs</h2>
+<p>The app is an Atlassian Forge app. Its code runs on Atlassian's infrastructure, and the data it keeps is stored in Forge storage, which Atlassian hosts in the same region as your Jira site. We run no separate backend or database, and no analytics or tracking.</p>
+
+<h2>2. Data the app stores (inside Atlassian)</h2>
+<table>
+  <tr><th>Data</th><th>Purpose</th><th>Where</th></tr>
+  <tr><td>Settings, routing rules and reply templates written by your admins. Rules may include assignee account IDs.</td><td>To triage requests the way your team wants.</td><td>Forge storage</td></tr>
+  <tr><td>Triage results for each request: likely duplicate request keys and scores, the routing suggestion and, when AI is on, the AI summary, priority suggestion, duplicate reasons and draft reply.</td><td>To show results in the Triage panel without recomputing them.</td><td>Forge storage</td></tr>
+  <tr><td>Your Anthropic or OpenAI API key, if an admin saves one, plus its last four characters to display it.</td><td>To call the AI provider you chose.</td><td>Forge encrypted secret storage</td></tr>
+  <tr><td>The list of OpenAI model names your key can use.</td><td>To fill the model picker.</td><td>Forge storage</td></tr>
+</table>
+<p>The app reads requests, comments, participants and users through Jira's APIs to do its job. It writes only what you would expect: internal notes, the routing you apply, duplicate links, merged participants, public replies an agent sends, and status changes when an agent closes a duplicate.</p>
+
+<h2>3. Data sent outside Atlassian (only with AI triage on)</h2>
+<p>AI triage is off by default. When a Jira admin turns it on and saves an API key, the app sends the following to the provider the admin chose, over HTTPS (TLS 1.2 or later):</p>
+<ul>
+  <li>The request summary, description (up to 6,000 characters) and request type.</li>
+  <li>The names and keywords of your enabled routing rules.</li>
+  <li>Up to 10 earlier requests from the same project that may be related: their keys, summaries, statuses and up to 600 characters of each description.</li>
+</ul>
+<p>Reporter names, email addresses and account IDs are <b>not</b> sent. Request descriptions can still contain personal data that customers typed in.</p>
+<table>
+  <tr><th>Provider</th><th>Address</th><th>Governed by</th></tr>
+  <tr><td>Anthropic</td><td><code>api.anthropic.com</code></td><td>Your own agreement with Anthropic (for example its Commercial Terms) and its data retention settings.</td></tr>
+  <tr><td>OpenAI</td><td><code>api.openai.com</code></td><td>Your own agreement with OpenAI (for example its Services Agreement) and its data controls.</td></tr>
+</table>
+<p>Because the call uses <b>your</b> API key, the AI provider processes this data for you under <b>your</b> account and terms. Check your provider's data retention and training settings. We are not a party to that exchange and do not receive the data or the responses.</p>
+
+<h2>4. Logs</h2>
+<p>The app writes short operational logs in Atlassian's Forge platform, such as request keys, counts, the model used, token counts and error messages. It does not log request text, names or API keys. Atlassian lets us view these logs only if your site admin allows it.</p>
+
+<h2>5. Our role under data protection law</h2>
+<p>For data the app handles inside Atlassian, your organisation is the controller, and we are a processor to the extent any law treats us as one. The terms are in our <a href="dpa.html">Data Processing Addendum</a>. Atlassian hosts the platform under your agreement with Atlassian. If you turn on AI triage, the AI provider acts under your own agreement with that provider.</p>
+
+<h2>6. Retention and deletion</h2>
+<ul>
+  <li>Triage results stay in Forge storage while the app is installed, so the panel can show them.</li>
+  <li>An admin can remove a saved API key at any time with <b>Remove</b> in the settings. It is deleted at once.</li>
+  <li>When you uninstall the app, Atlassian soft-deletes its stored data and then removes it under Atlassian's Forge data retention schedule. If you reinstall within 21 days, Atlassian may relink the earlier data.</li>
+  <li>Notes and comments the app added to requests are ordinary Jira content. They stay until you delete them.</li>
+</ul>
+
+<h2>7. Data residency and transfers</h2>
+<p>Forge storage lives in the same location as your Jira site. When AI triage is on, request text goes to Anthropic or OpenAI, which may process it in the United States or other countries, under your agreement with that provider. If your organisation requires data to stay in a region, leave AI triage off.</p>
+
+<h2>8. Security</h2>
+<p>See our <a href="security.html">security page</a>. In brief: the app has the fewest permissions it needs, API keys are stored encrypted and never reach the browser, only Jira admins can change settings, and the Rovo agent acts with the permissions of the person using it.</p>
+
+<h2>9. Your rights and contact</h2>
+<p>Most requests about personal data in Jira are best handled by your organisation's Jira admin, who controls that data. You can also contact us at <a href="mailto:[[CONTACT_EMAIL]]">[[CONTACT_EMAIL]]</a> or write to [[LEGAL_NAME]], [[POSTAL_ADDRESS]]. We will reply within 30 days.</p>
+
+<h2>10. Changes</h2>
+<p>If we change what data the app handles, we will update this page and the effective date before the change ships, and tell admins in the Marketplace release notes.</p>
+</main>

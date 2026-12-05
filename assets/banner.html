@@ -1,0 +1,63 @@
+<!doctype html>
+<!--
+  Marketplace banner for Triage Agent (1120 x 548). katyar "Tiles" system, maroon variant.
+  Render: Chrome headless, --window-size=1120,548 (see README in this folder).
+  Fonts: Inter Tight, Newsreader Italic, IBM Plex Mono (Google Fonts; installed locally).
+-->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1120px; height: 548px; overflow: hidden; background: #5E1A2A; }
+  .stage { position: relative; width: 1120px; height: 548px; }
+
+  /* Tiles */
+  .grid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(3, 1fr); }
+  .t { position: relative; border-right: 1px solid rgba(246,190,142,.07); border-bottom: 1px solid rgba(246,190,142,.07); }
+  .a { background: #5E1A2A; } .b { background: #561726; } .c { background: #652031; } .d { background: #6E2437; }
+  .copper { background: linear-gradient(160deg, #D58A50, #C97A40 55%, #B5682F); }
+  .label { position: absolute; top: 14px; left: 16px; font: 500 10.5px 'IBM Plex Mono', monospace; letter-spacing: .28em; text-transform: uppercase; color: rgba(246,190,142,.42); }
+  .label.bottom { top: auto; bottom: 14px; }
+
+  /* Thin arcs */
+  .arc { position: absolute; border-radius: 50%; border: 1px solid rgba(246,190,142,.16); }
+
+  /* Logo tile */
+  .logo { position: absolute; left: 34px; top: 32px; width: 118px; height: 118px; border-radius: 26px; box-shadow: 0 10px 30px rgba(28,10,14,.35); }
+
+  /* Copy */
+  .copy { position: absolute; left: 218px; top: 142px; }
+  .app { font: 600 25px 'Inter Tight', sans-serif; letter-spacing: -.01em; color: #FBF6F0; }
+  .app span { font-weight: 500; color: rgba(251,246,240,.55); }
+  h1 { margin-top: 26px; font: 700 70px/0.98 'Inter Tight', sans-serif; letter-spacing: -.045em; color: #FBF6F0; }
+  h2 { margin-top: 6px; font: italic 400 64px/1.05 'Newsreader', Georgia, serif; letter-spacing: -.02em; color: #F6BE8E; }
+  .flow { margin-top: 30px; font: 500 13px 'IBM Plex Mono', monospace; letter-spacing: .24em; text-transform: uppercase; color: rgba(251,246,240,.62); }
+  .flow b { font-weight: 500; color: #F6BE8E; padding: 0 10px; }
+  .by { position: absolute; left: 218px; bottom: 34px; font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .28em; text-transform: uppercase; color: rgba(246,190,142,.7); }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="grid">
+    <div class="t b"></div><div class="t a"><span class="label">Triage Agent</span></div><div class="t c"></div><div class="t a"></div><div class="t d"></div><div class="t b"></div>
+    <div class="t a"><span class="label">Duplicates</span></div><div class="t c"></div><div class="t a"></div><div class="t b"></div><div class="t a"></div><div class="t c"><span class="label">Routing</span></div>
+    <div class="t c"><span class="label bottom">First reply</span></div><div class="t a"></div><div class="t b"></div><div class="t d"></div><div class="t a"><span class="label">Your own AI key</span></div><div class="t copper"></div>
+  </div>
+
+  <div class="arc" style="width:760px;height:760px;left:-300px;top:40px"></div>
+  <div class="arc" style="width:620px;height:620px;left:760px;top:-330px"></div>
+
+  <img class="logo" src="logo.svg" alt="">
+
+  <div class="copy">
+    <div class="app">Triage Agent <span>for Jira Service Management</span></div>
+    <h1>Every request, sorted.</h1>
+    <h2>Before anyone opens it.</h2>
+    <div class="flow">Find duplicates<b>→</b>route<b>→</b>draft the first reply</div>
+  </div>
+  <div class="by">by katyarailabs</div>
+</div>
+</body>
+</html>

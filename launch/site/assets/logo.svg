@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Triage Agent</title>
+  <!--
+    Triage Agent by katyarailabs. Built from the katyar visual language (rounded diamonds,
+    copper chevron, maroon gradients, ivory tile) but a distinct mark:
+    the queue (two small copper diamonds) feeds the request (maroon diamond),
+    which a copper chevron routes forward.
+  -->
+  <defs>
+    <linearGradient id="maroon" x1=".15" y1="0" x2=".9" y2=".95">
+      <stop offset="0" stop-color="#8A3346"/>
+      <stop offset=".55" stop-color="#5E1A2A"/>
+      <stop offset="1" stop-color="#3E0F1B"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1=".2" x2="1" y2=".8">
+      <stop offset="0" stop-color="#3E0F1B"/>
+      <stop offset="1" stop-color="#22080E"/>
+    </linearGradient>
+    <linearGradient id="copper" gradientUnits="userSpaceOnUse" x1="430" y1="0" x2="830" y2="0">
+      <stop offset="0" stop-color="#F6BE8E"/>
+      <stop offset=".6" stop-color="#C97A40"/>
+      <stop offset="1" stop-color="#8E4A1E"/>
+    </linearGradient>
+    <linearGradient id="copper-small" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6BE8E"/>
+      <stop offset="1" stop-color="#C97A40"/>
+    </linearGradient>
+    <clipPath id="diamond-clip">
+      <rect x="-113" y="-113" width="226" height="226" rx="44" transform="translate(540 512) rotate(45)"/>
+    </clipPath>
+    <!-- Gap between the chevron and the diamond in front of it. -->
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <rect x="-145" y="-145" width="290" height="290" rx="64" transform="translate(540 512) rotate(45)" fill="#000"/>
+    </mask>
+  </defs>
+
+  <!-- Ivory tile -->
+  <rect width="1024" height="1024" rx="200" fill="#FBF6F0"/>
+
+  <!-- Chevron: routes the request forward -->
+  <g mask="url(#gap)">
+    <path d="M 450 236 L 820 512 L 450 788 L 450 668 L 662 512 L 450 356 Z"
+          fill="url(#copper)" stroke="url(#copper)" stroke-width="40" stroke-linejoin="round"/>
+  </g>
+
+  <!-- The request -->
+  <g clip-path="url(#diamond-clip)">
+    <rect width="1024" height="1024" fill="url(#maroon)"/>
+    <path d="M 330 600 C 450 590, 540 470, 650 455 C 710 448, 760 465, 800 490 L 800 800 L 330 800 Z" fill="url(#shade)" opacity=".6"/>
+  </g>
+
+  <!-- The queue -->
+  <rect x="-41" y="-41" width="82" height="82" rx="18" transform="translate(316 512) rotate(45)" fill="url(#copper-small)"/>
+  <rect x="-25" y="-25" width="50" height="50" rx="12" transform="translate(210 512) rotate(45)" fill="#F6BE8E"/>
+</svg>
