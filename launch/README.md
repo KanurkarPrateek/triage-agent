@@ -22,21 +22,19 @@ Sources: Atlassian's developer docs, read on 2026-12-05. They are linked inline 
 | 6 | Reviewer notes: scopes, remote hosts, Rovo checks (`reviewer-notes.md`) | Done | ✅ paste in |
 | 7 | Demo video (`video/triage-agent-demo.mp4`, 69 s, VoiceStudio voiceover "The Teacher") | Done without AI | ⏳ AI/BYOK scenes need an API key |
 | 8 | Screenshots 1840×900 and 580×330 (`screenshots/`) | Highlights 1 and 2 done | ⏳ highlight 3 (AI) needs an API key |
-| 9 | Deploy to production | **You** | ✅ v2.0.0, 2026-12-05. Redeploy for the demo fixes (below) |
-| 10 | Turn on sharing | **You** | ⏳ |
+| 9 | Deploy to production | **You** | ✅ 2026-12-05 15:09 UTC, includes the demo fixes |
+| 10 | Turn on sharing | **You** | ✅ Sharing with anyone, Jira |
 | 11 | Publish the Developer Space and accept the Partner Agreement | **You** | ⏳ |
 | 12 | Put the site online | Me, after step 4 | ⏳ |
 | 13 | Create the listing, P&S tab, submit | **You** (copy-paste) | ⏳ |
 | 14 | Partner verification (ID check) within 14 days | **You** | ⏳ after submitting |
 
-## Bugs found while recording the demo (fixed on development, not yet on production)
+## Bugs found while recording the demo (fixed, deployed to production)
 - Merge failed with "Unexpected end of JSON input": Jira's link endpoint returns an empty body. Fixed in `src/lib/jira.js`.
 - The merge confirm stayed open after merging. It now closes.
 - Closed requests were offered as merge targets. They are now listed for reference only.
 - The key-status badge was clipped to "n..". Fixed.
 - Reply and template boxes showed 2 lines. Now 7 and 5.
-
-Run `! ./forge.sh deploy -e production` again before submitting.
 
 ## Your steps, in order
 
