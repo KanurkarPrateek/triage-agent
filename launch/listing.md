@@ -35,10 +35,12 @@ Triage Agent checks every new service desk request for duplicates, routes it wit
 - **Caption** (max 220): Routing rules live on one settings page. No scripting or automation rules needed.
 
 ### 3
-- **Title** (max 50): AI triage on your own key, no Rovo credits
-- **Summary** (max 220): Add your Anthropic or OpenAI key to get a summary, suggested priority, duplicate reasons and a drafted reply for each request. The AI only suggests; agents decide. Off by default.
-- **Screenshot:** `screenshots/highlight-3-ai.png` and `screenshots/highlight-3-ai-crop.png`
-- **Caption** (max 220): Bring your own key: you pay your AI provider directly, and data goes only where you choose.
+- **Title** (max 50): Reply in seconds from your own templates
+- **Summary** (max 220): Admins write reply templates with placeholders for the reporter, request and agent. Agents pick one in the panel, edit it, and send it as a public reply or save it as an internal note.
+- **Screenshot:** `screenshots/highlight-3-templates.png` (1840×900) and `screenshots/highlight-3-templates-crop.png` (580×330)
+- **Caption** (max 220): Templates fill in the customer's name and request. Optional AI triage on your own key can also draft the reply.
+
+> Later, once AI triage has been recorded with a real key, this highlight can switch to "AI triage on your own key, no Rovo credits" with `screenshots/highlight-3-ai.png`.
 
 ## More details (max 1000)
 
@@ -65,7 +67,7 @@ AI triage is optional and needs your own Anthropic or OpenAI API key. Everything
 
 - Logo: `../assets/logo-144.png`
 - Banner: `../assets/banner-1120x548.png`
-- Video: upload `video/triage-agent-demo.mp4` to YouTube (unlisted or public) and paste the link.
+- Video: upload `video/triage-agent-demo-voiceless.mp4` to YouTube (unlisted or public) and paste the link.
 
 ## Release (first version)
 

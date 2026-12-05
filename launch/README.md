@@ -24,7 +24,7 @@ Sources: Atlassian's developer docs, read on 2026-12-05. They are linked inline 
 | 8 | Screenshots 1840×900 and 580×330 (`screenshots/`) | Highlights 1 and 2 done | ⏳ highlight 3 (AI) needs an API key |
 | 9 | Deploy to production | **You** | ✅ 2026-12-05 15:09 UTC, includes the demo fixes |
 | 10 | Turn on sharing | **You** | ✅ Sharing with anyone, Jira |
-| 11 | Publish the Developer Space and accept the Partner Agreement | **You** | ⏳ |
+| 11 | Publish the Developer Space and accept the Partner Agreement | **You** | ✅ as KatyarAiLabs |
 | 12 | Put the site online | Me, after step 4 | ⏳ |
 | 13 | Create the listing, P&S tab, submit | **You** (copy-paste) | ⏳ |
 | 14 | Partner verification (ID check) within 14 days | **You** | ⏳ after submitting |
