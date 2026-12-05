@@ -1,6 +1,6 @@
 # Triage Agent for Jira Service Management
 
-**Atlassian Marketplace:** [Triage Agent for JSM](https://marketplace.atlassian.com/search?query=Triage%20Agent%20for%20JSM) by KatyarAiLabs, free. *Listing under review: this link searches the Marketplace until the listing is approved, then it will point straight to it.*
+**Atlassian Marketplace:** [Triage Agent for JSM](https://marketplace.atlassian.com/search?query=Triage%20Agent%20for%20JSM) by KatyarAiLabs, free. **Demo video:** https://youtu.be/R_L8i5-u1Z0. *Listing under review: this link searches the Marketplace until the listing is approved, then it will point straight to it.*
 
 A Forge app that gets new service desk requests to the right place:
 

@@ -67,7 +67,7 @@ AI triage is optional and needs your own Anthropic or OpenAI API key. Everything
 
 - Logo: `../assets/logo-144.png`
 - Banner: `../assets/banner-1120x548.png`
-- Video: upload `video/triage-agent-demo-voiceless.mp4` to YouTube (unlisted or public) and paste the link.
+- Video: https://youtu.be/R_L8i5-u1Z0
 
 ## Release (first version)
 
